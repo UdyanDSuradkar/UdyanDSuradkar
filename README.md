@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Udyan, full-stack developer. React, Next.js, TypeScript, Node.js, PostgreSQL, Prisma. Exploring system design and DevOps." />
-</p>
-
 <h1 align="center">Hey, I’m Udyan 👋</h1>
 
 <p align="center">
@@ -9,6 +5,16 @@
   <a href="https://www.linkedin.com/in/udyan-suradkar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:suradkarudyan18@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+```ts
+const udyan = {
+  role: 'Full-Stack Developer',
+  frontend: ['React', 'Next.js', 'TypeScript'],
+  backend: ['Node.js', 'PostgreSQL', 'Prisma'],
+  exploring: ['System Design', 'DevOps'],
+  motto: 'Engineering meets design.',
+};
+```
 
 ---
 
@@ -69,12 +75,6 @@
 
 <p align="center">
   <sub>Currently exploring backend architecture, DevOps and production-ready systems.</sub>
-</p>
-
-<h2 align="center">✦ Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=UdyanDSuradkar&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
