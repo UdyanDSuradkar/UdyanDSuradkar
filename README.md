@@ -143,18 +143,6 @@ Immersive portfolio experiment combining 3D, motion and interaction.
 </tr>
 </table>
 
-<br/>
-<br/>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=UdyanDSuradkar&layout=compact&hide_border=true&theme=transparent"
-    height="165"
-  />
-</p>
-
-<br/>
-
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:111111,100:444444"
