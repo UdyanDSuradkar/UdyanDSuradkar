@@ -55,9 +55,6 @@ Interactive COVID-19 data visualization platform.
 
 <p align="center">
   <a href="https://github.com/UdyanDSuradkar/know-covid">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=UdyanDSuradkar&repo=know-covid&theme=transparent&hide_border=true"
-    />
   </a>
 </p>
 
