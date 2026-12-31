@@ -76,9 +76,6 @@ Modern travel agency dashboard and web experience.
 
 <p align="center">
   <a href="https://github.com/UdyanDSuradkar/travel-agency-dashboard">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=UdyanDSuradkar&repo=travel-agency-dashboard&theme=transparent&hide_border=true"
-    />
   </a>
 </p>
 
@@ -104,9 +101,6 @@ Immersive portfolio experiment combining 3D, motion and interaction.
 
 <p align="center">
   <a href="https://github.com/UdyanDSuradkar/my-portfolio">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=UdyanDSuradkar&repo=my-portfolio&theme=transparent&hide_border=true"
-    />
   </a>
 </p>
 
