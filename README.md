@@ -1,151 +1,65 @@
-<h1 align="center">Hey, I'm Udyan 👋</h1>
+<h1 align="center">Hey, I’m Udyan 👋</h1>
 
 <p align="center">
-  <strong>Software Engineer · Full-Stack Developer</strong>
-</p>
-
-<p align="center">
+  <strong>Software Engineer · Full-Stack Developer</strong><br/>
   I build modern web experiences where <strong>engineering meets design.</strong>
 </p>
 
 <p align="center">
-  <a href="https://uds-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/udyan-suradkar/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:suradkarudyan18@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,next,ts,js,nodejs,tailwind,postgres,supabase,prisma,docker,git,github&perline=6" />
-</p>
-
-<p align="center">
-  <sub>
-    React · Next.js · TypeScript · JavaScript · Node.js · Tailwind · PostgreSQL · Supabase · Prisma · Docker · Git
-  </sub>
-</p>
-
-<p align="center">
-  <sub>Currently exploring backend architecture, DevOps & production-ready systems.</sub>
+  <a href="https://uds-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/udyan-suradkar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:suradkarudyan18@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
 <h2 align="center">✦ Selected Work</h2>
 
-<br/>
-
 <table>
 <tr>
-
 <td width="50%" valign="top">
-
-<h3 align="center">Know Covid</h3>
-
-<p align="center">
-Interactive COVID-19 data visualization platform.
-</p>
-
-<p align="center">
-  <a href="https://github.com/UdyanDSuradkar/know-covid">
-  </a>
-</p>
-
-<p align="center">
-  <sub>
-    World Map · Timelines · Comparison · Filtering · Data Visualization
-  </sub>
-</p>
-
+<h3 align="center">🌍 Know Covid</h3>
+<p align="center">Explore COVID-19 data through a world map, timelines, comparisons and filters.</p>
+<p align="center"><sub>Data Visualization · Interactive Maps</sub></p>
+<p align="center"><a href="https://github.com/UdyanDSuradkar/know-covid"><strong>View code →</strong></a></p>
 </td>
 
 <td width="50%" valign="top">
-
-<h3 align="center">Flyora</h3>
-
-<p align="center">
-Modern travel agency dashboard and web experience.
-</p>
-
-<p align="center">
-  <a href="https://github.com/UdyanDSuradkar/travel-agency-dashboard">
-  </a>
-</p>
-
-<p align="center">
-  <sub>
-    React · TypeScript · Tailwind · Routing · Dashboard UI
-  </sub>
-</p>
-
+<h3 align="center">✈️ Flyora</h3>
+<p align="center">A travel agency dashboard with a modern, routed web interface.</p>
+<p align="center"><sub>React · TypeScript · Tailwind</sub></p>
+<p align="center"><a href="https://github.com/UdyanDSuradkar/travel-agency-dashboard"><strong>View code →</strong></a></p>
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%" valign="top">
-
-<h3 align="center">3D Portfolio</h3>
-
-<p align="center">
-Immersive portfolio experiment combining 3D, motion and interaction.
-</p>
-
-<p align="center">
-  <a href="https://github.com/UdyanDSuradkar/my-portfolio">
-  </a>
-</p>
-
-<p align="center">
-  <sub>
-    Three.js · React Three Fiber · GSAP · Tailwind
-  </sub>
-</p>
+<h3 align="center">🧊 3D Portfolio</h3>
+<p align="center">An immersive experiment combining 3D, motion and interaction.</p>
+<p align="center"><sub>Three.js · React Three Fiber · GSAP · Tailwind</sub></p>
+<p align="center"><a href="https://github.com/UdyanDSuradkar/my-portfolio"><strong>View code →</strong></a></p>
 </td>
 
 <td width="50%" valign="top">
-
-<h3 align="center">What's Next?</h3>
-
-<p align="center">
-  Building more serious full-stack systems.
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,postgres,docker,linux&perline=4" />
-</p>
-
-<p align="center">
-  <sub>
-    APIs · Authentication · Databases · Infrastructure · DevOps
-  </sub>
-</p>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2200&pause=700&color=666666&center=true&vCenter=true&width=350&lines=building...;learning...;"
-    alt="Currently building"
-  />
-</p>
-
+<h3 align="center">🚧 What’s Next</h3>
+<p align="center">Building more serious full-stack systems that are ready for production.</p>
+<p align="center"><sub>APIs · Authentication · Databases · Infrastructure · DevOps</sub></p>
 </td>
-
 </tr>
 </table>
 
+---
+
+<h2 align="center">✦ Toolbox</h2>
+
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:111111,100:444444"
-    width="100%"
-  />
+  <img src="https://skillicons.dev/icons?i=react,next,ts,js,tailwind,threejs,nodejs,postgres,supabase,prisma,docker,git,github&perline=7" alt="React, Next.js, TypeScript, JavaScript, Tailwind, Three.js, Node.js, PostgreSQL, Supabase, Prisma, Docker, Git, GitHub" />
+</p>
+
+<p align="center">
+  <sub>Currently exploring backend architecture, DevOps and production-ready systems.</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:111111,100:444444" width="100%" alt="" />
 </p>
